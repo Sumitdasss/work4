@@ -77,7 +77,7 @@ position: relative;
      left: 0;
     bottom: 0;
     content: "";
-    transition: all 10s ease;
+ transition: 0.4s;
 }
 .bannerText h1::after{
     position: absolute;
@@ -87,7 +87,7 @@ position: relative;
      top: 0;
     right: 0;
     content: "";
-    transition: all 10s ease;
+transition: 0.4s;
 }
 
     
